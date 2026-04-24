@@ -1,0 +1,141 @@
+/* Pamata iestatījumi */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* Galvenes dizains kur ir flexbox */
+header {
+    background-color: #791919;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex; /* flexbox elements */
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap; /* responsīvais dizains, kas ļauj sakārtoties divās rindās mazos ekrānos */
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+nav ul li a:hover {
+    background-color: #8d2f2f;
+}
+
+/* galvenā satura dizains */
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.galvena-bilde {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 5px;
+    display: block;
+    margin: 10px auto;
+}
+
+.ekstra-dala {
+    background-color: #e9ecef;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* kājene */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    margin-top: 30px;
+}
+
+/* tumšā režīma klase, ko pievienos JS no W3schools */
+.tumšais-rezims {
+    background-color: #222;
+    color: #ddd;
+}
+.tumšais-rezims main {
+    background-color: #333;
+    color: #fff;
+}
+
+/* tabulas noformējums */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+table th, table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+table th {
+    background-color: #791919;
+    color: white;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* tumšā režīma pielāgojums tabulai W3schools */
+.tumšais-rezims table tr:nth-child(even) {
+    background-color: #444;
+}
+.tumšais-rezims table tr:hover {
+    background-color: #555;
+}
+
+/* galerijas grid izkārtojums lai būtu responsīvi */
+.attelu-galerija {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.attelu-galerija div {
+    background-color: #eee;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.attelu-galerija img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.tumšais-rezims .attelu-galerija div {
+    background-color: #444;
+}
